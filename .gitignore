@@ -69,7 +69,6 @@ metadata.pkl
 clean_cpe_dataset.json
 clean_cve_final-*.json
 clean_techniques.json
-technique_with_tactics.json
 final_technique_data.json
 network_sbom.json
 
