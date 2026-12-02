@@ -54,4 +54,28 @@ def load_attack_texts(limit=40):
 
 texts = SAFE_GUIDANCE + load_cwe_texts() + load_attack_texts()
 
+
+def load_cve_texts(limit=100):
+    path = Path("cleaned_cve.json")
+    if not path.exists():
+        return []
+
+    cves = json.load(open(path, encoding="utf-8"))
+    texts = []
+    for cve in cves[:limit]:
+        cve_id = cve.get("cve_id", "")
+        description = cve.get("description", "")
+        products = ", ".join(
+            cpe.get("product", "")
+            for cpe in cve.get("cpe", [])
+            if cpe.get("product")
+        )
+        texts.append(
+            f"CVE {cve_id}: {description} affected products: {products or 'unknown'}."
+        )
+    return texts
+
+
+texts = SAFE_GUIDANCE + load_cve_texts() + load_cwe_texts() + load_attack_texts()
+
 build_vector_db(texts)
