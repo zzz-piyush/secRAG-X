@@ -67,13 +67,10 @@ metadata.pkl
 
 # Large JSON datasets (tracked via DVC or separate download)
 clean_cpe_dataset.json
-cleaned_cve.json
 clean_cve_final-*.json
-cleaned_cwe.json
 clean_techniques.json
 technique_with_tactics.json
 final_technique_data.json
-enterprise_assets.json
 network_sbom.json
 
 # Generated reports and render scratch

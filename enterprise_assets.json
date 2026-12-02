@@ -1,0 +1,1294 @@
+[
+  {
+    "asset_id": "SRV-001",
+    "hostname": "asset-1",
+    "ip": "192.168.1.10",
+    "os": "windows server 2019",
+    "software": [
+      {
+        "name": "windows server",
+        "version": "2019"
+      },
+      {
+        "name": "openssl",
+        "version": "1.1.1"
+      },
+      {
+        "name": "nmap",
+        "version": "7.80"
+      },
+      {
+        "name": "mongodb",
+        "version": "5.0"
+      },
+      {
+        "name": "php",
+        "version": "8.1"
+      }
+    ],
+    "department": "Security",
+    "criticality": "MEDIUM"
+  },
+  {
+    "asset_id": "SRV-002",
+    "hostname": "asset-2",
+    "ip": "192.168.1.11",
+    "os": "windows server 2019",
+    "software": [
+      {
+        "name": "windows server",
+        "version": "2019"
+      },
+      {
+        "name": "wireshark",
+        "version": "3.6"
+      },
+      {
+        "name": "php",
+        "version": "8.1"
+      }
+    ],
+    "department": "Engineering",
+    "criticality": "HIGH"
+  },
+  {
+    "asset_id": "SRV-003",
+    "hostname": "asset-3",
+    "ip": "192.168.1.12",
+    "os": "windows server 2016",
+    "software": [
+      {
+        "name": "windows server",
+        "version": "2016"
+      },
+      {
+        "name": "mysql",
+        "version": "8.0"
+      },
+      {
+        "name": "mongodb",
+        "version": "4.4"
+      }
+    ],
+    "department": "Security",
+    "criticality": "MEDIUM"
+  },
+  {
+    "asset_id": "SRV-004",
+    "hostname": "asset-4",
+    "ip": "192.168.1.13",
+    "os": "ubuntu 20.04",
+    "software": [
+      {
+        "name": "ubuntu",
+        "version": "20.04"
+      },
+      {
+        "name": "microsoft sql server",
+        "version": "2016"
+      },
+      {
+        "name": "mongodb",
+        "version": "5.0"
+      },
+      {
+        "name": "wireshark",
+        "version": "4.0"
+      }
+    ],
+    "department": "Security",
+    "criticality": "HIGH"
+  },
+  {
+    "asset_id": "SRV-005",
+    "hostname": "asset-5",
+    "ip": "192.168.1.14",
+    "os": "windows server 2019",
+    "software": [
+      {
+        "name": "windows server",
+        "version": "2019"
+      },
+      {
+        "name": "nginx",
+        "version": "1.18.0"
+      },
+      {
+        "name": "mysql",
+        "version": "8.0"
+      },
+      {
+        "name": "apache",
+        "version": "2.4.57"
+      },
+      {
+        "name": "docker",
+        "version": "24.0"
+      }
+    ],
+    "department": "Security",
+    "criticality": "HIGH"
+  },
+  {
+    "asset_id": "SRV-006",
+    "hostname": "asset-6",
+    "ip": "192.168.1.15",
+    "os": "windows server 2019",
+    "software": [
+      {
+        "name": "windows server",
+        "version": "2019"
+      },
+      {
+        "name": "nginx",
+        "version": "1.22.0"
+      },
+      {
+        "name": "mongodb",
+        "version": "5.0"
+      },
+      {
+        "name": "python",
+        "version": "3.9"
+      }
+    ],
+    "department": "Security",
+    "criticality": "CRITICAL"
+  },
+  {
+    "asset_id": "SRV-007",
+    "hostname": "asset-7",
+    "ip": "192.168.1.16",
+    "os": "windows 10",
+    "software": [
+      {
+        "name": "windows",
+        "version": "10"
+      },
+      {
+        "name": "openssl",
+        "version": "1.1.1"
+      },
+      {
+        "name": "python",
+        "version": "3.10"
+      }
+    ],
+    "department": "Database",
+    "criticality": "CRITICAL"
+  },
+  {
+    "asset_id": "SRV-008",
+    "hostname": "asset-8",
+    "ip": "192.168.1.17",
+    "os": "windows 10",
+    "software": [
+      {
+        "name": "windows",
+        "version": "10"
+      },
+      {
+        "name": "docker",
+        "version": "20.10"
+      },
+      {
+        "name": "apache",
+        "version": "2.4.57"
+      },
+      {
+        "name": "nmap",
+        "version": "7.80"
+      },
+      {
+        "name": "nginx",
+        "version": "1.18.0"
+      }
+    ],
+    "department": "Database",
+    "criticality": "HIGH"
+  },
+  {
+    "asset_id": "SRV-009",
+    "hostname": "asset-9",
+    "ip": "192.168.1.18",
+    "os": "ubuntu 22.04",
+    "software": [
+      {
+        "name": "ubuntu",
+        "version": "22.04"
+      },
+      {
+        "name": "nmap",
+        "version": "7.93"
+      },
+      {
+        "name": "microsoft sql server",
+        "version": "2016"
+      },
+      {
+        "name": "mongodb",
+        "version": "4.4"
+      },
+      {
+        "name": "docker",
+        "version": "20.10"
+      }
+    ],
+    "department": "Engineering",
+    "criticality": "LOW"
+  },
+  {
+    "asset_id": "SRV-010",
+    "hostname": "asset-10",
+    "ip": "192.168.1.19",
+    "os": "windows 10",
+    "software": [
+      {
+        "name": "windows",
+        "version": "10"
+      },
+      {
+        "name": "mongodb",
+        "version": "5.0"
+      },
+      {
+        "name": "php",
+        "version": "8.1"
+      },
+      {
+        "name": "python",
+        "version": "3.9"
+      }
+    ],
+    "department": "Database",
+    "criticality": "HIGH"
+  },
+  {
+    "asset_id": "SRV-011",
+    "hostname": "asset-11",
+    "ip": "192.168.1.20",
+    "os": "windows server 2016",
+    "software": [
+      {
+        "name": "windows server",
+        "version": "2016"
+      },
+      {
+        "name": "mongodb",
+        "version": "4.4"
+      },
+      {
+        "name": "docker",
+        "version": "20.10"
+      }
+    ],
+    "department": "Database",
+    "criticality": "HIGH"
+  },
+  {
+    "asset_id": "SRV-012",
+    "hostname": "asset-12",
+    "ip": "192.168.1.21",
+    "os": "ubuntu 20.04",
+    "software": [
+      {
+        "name": "ubuntu",
+        "version": "20.04"
+      },
+      {
+        "name": "mysql",
+        "version": "5.7"
+      },
+      {
+        "name": "docker",
+        "version": "20.10"
+      }
+    ],
+    "department": "DevOps",
+    "criticality": "MEDIUM"
+  },
+  {
+    "asset_id": "SRV-013",
+    "hostname": "asset-13",
+    "ip": "192.168.1.22",
+    "os": "ubuntu 22.04",
+    "software": [
+      {
+        "name": "ubuntu",
+        "version": "22.04"
+      },
+      {
+        "name": "microsoft sql server",
+        "version": "2019"
+      },
+      {
+        "name": "docker",
+        "version": "20.10"
+      },
+      {
+        "name": "mysql",
+        "version": "5.7"
+      },
+      {
+        "name": "nmap",
+        "version": "7.93"
+      }
+    ],
+    "department": "Security",
+    "criticality": "MEDIUM"
+  },
+  {
+    "asset_id": "SRV-014",
+    "hostname": "asset-14",
+    "ip": "192.168.1.23",
+    "os": "windows 10",
+    "software": [
+      {
+        "name": "windows",
+        "version": "10"
+      },
+      {
+        "name": "nmap",
+        "version": "7.93"
+      },
+      {
+        "name": "wireshark",
+        "version": "4.0"
+      },
+      {
+        "name": "docker",
+        "version": "20.10"
+      }
+    ],
+    "department": "DevOps",
+    "criticality": "MEDIUM"
+  },
+  {
+    "asset_id": "SRV-015",
+    "hostname": "asset-15",
+    "ip": "192.168.1.24",
+    "os": "windows server 2016",
+    "software": [
+      {
+        "name": "windows server",
+        "version": "2016"
+      },
+      {
+        "name": "wireshark",
+        "version": "4.0"
+      },
+      {
+        "name": "microsoft sql server",
+        "version": "2016"
+      }
+    ],
+    "department": "DevOps",
+    "criticality": "MEDIUM"
+  },
+  {
+    "asset_id": "SRV-016",
+    "hostname": "asset-16",
+    "ip": "192.168.1.25",
+    "os": "windows 10",
+    "software": [
+      {
+        "name": "windows",
+        "version": "10"
+      },
+      {
+        "name": "apache",
+        "version": "2.4.54"
+      },
+      {
+        "name": "openssl",
+        "version": "1.1.1"
+      }
+    ],
+    "department": "Engineering",
+    "criticality": "CRITICAL"
+  },
+  {
+    "asset_id": "SRV-017",
+    "hostname": "asset-17",
+    "ip": "192.168.1.26",
+    "os": "ubuntu 22.04",
+    "software": [
+      {
+        "name": "ubuntu",
+        "version": "22.04"
+      },
+      {
+        "name": "apache",
+        "version": "2.4.54"
+      },
+      {
+        "name": "nmap",
+        "version": "7.80"
+      }
+    ],
+    "department": "DevOps",
+    "criticality": "CRITICAL"
+  },
+  {
+    "asset_id": "SRV-018",
+    "hostname": "asset-18",
+    "ip": "192.168.1.27",
+    "os": "ubuntu 20.04",
+    "software": [
+      {
+        "name": "ubuntu",
+        "version": "20.04"
+      },
+      {
+        "name": "openssl",
+        "version": "3.0"
+      },
+      {
+        "name": "nginx",
+        "version": "1.22.0"
+      }
+    ],
+    "department": "IT",
+    "criticality": "MEDIUM"
+  },
+  {
+    "asset_id": "SRV-019",
+    "hostname": "asset-19",
+    "ip": "192.168.1.28",
+    "os": "ubuntu 22.04",
+    "software": [
+      {
+        "name": "ubuntu",
+        "version": "22.04"
+      },
+      {
+        "name": "wireshark",
+        "version": "4.0"
+      },
+      {
+        "name": "mongodb",
+        "version": "4.4"
+      },
+      {
+        "name": "openssl",
+        "version": "3.0"
+      },
+      {
+        "name": "docker",
+        "version": "24.0"
+      }
+    ],
+    "department": "Database",
+    "criticality": "HIGH"
+  },
+  {
+    "asset_id": "SRV-020",
+    "hostname": "asset-20",
+    "ip": "192.168.1.29",
+    "os": "ubuntu 20.04",
+    "software": [
+      {
+        "name": "ubuntu",
+        "version": "20.04"
+      },
+      {
+        "name": "nodejs",
+        "version": "16.0"
+      },
+      {
+        "name": "nmap",
+        "version": "7.80"
+      }
+    ],
+    "department": "Engineering",
+    "criticality": "HIGH"
+  },
+  {
+    "asset_id": "SRV-021",
+    "hostname": "asset-21",
+    "ip": "192.168.1.30",
+    "os": "windows 10",
+    "software": [
+      {
+        "name": "windows",
+        "version": "10"
+      },
+      {
+        "name": "wireshark",
+        "version": "3.6"
+      },
+      {
+        "name": "openssl",
+        "version": "3.0"
+      },
+      {
+        "name": "nodejs",
+        "version": "14.0"
+      }
+    ],
+    "department": "IT",
+    "criticality": "LOW"
+  },
+  {
+    "asset_id": "SRV-022",
+    "hostname": "asset-22",
+    "ip": "192.168.1.31",
+    "os": "windows 10",
+    "software": [
+      {
+        "name": "windows",
+        "version": "10"
+      },
+      {
+        "name": "mongodb",
+        "version": "5.0"
+      },
+      {
+        "name": "mysql",
+        "version": "5.7"
+      },
+      {
+        "name": "nmap",
+        "version": "7.93"
+      },
+      {
+        "name": "openssl",
+        "version": "3.0"
+      }
+    ],
+    "department": "Engineering",
+    "criticality": "MEDIUM"
+  },
+  {
+    "asset_id": "SRV-023",
+    "hostname": "asset-23",
+    "ip": "192.168.1.32",
+    "os": "windows 10",
+    "software": [
+      {
+        "name": "windows",
+        "version": "10"
+      },
+      {
+        "name": "php",
+        "version": "8.1"
+      },
+      {
+        "name": "wireshark",
+        "version": "4.0"
+      },
+      {
+        "name": "apache",
+        "version": "2.4.57"
+      }
+    ],
+    "department": "Engineering",
+    "criticality": "MEDIUM"
+  },
+  {
+    "asset_id": "SRV-024",
+    "hostname": "asset-24",
+    "ip": "192.168.1.33",
+    "os": "windows server 2019",
+    "software": [
+      {
+        "name": "windows server",
+        "version": "2019"
+      },
+      {
+        "name": "nginx",
+        "version": "1.22.0"
+      },
+      {
+        "name": "apache",
+        "version": "2.4.57"
+      },
+      {
+        "name": "php",
+        "version": "7.4"
+      }
+    ],
+    "department": "IT",
+    "criticality": "CRITICAL"
+  },
+  {
+    "asset_id": "SRV-025",
+    "hostname": "asset-25",
+    "ip": "192.168.1.34",
+    "os": "ubuntu 22.04",
+    "software": [
+      {
+        "name": "ubuntu",
+        "version": "22.04"
+      },
+      {
+        "name": "nginx",
+        "version": "1.22.0"
+      },
+      {
+        "name": "apache",
+        "version": "2.4.57"
+      }
+    ],
+    "department": "Engineering",
+    "criticality": "MEDIUM"
+  },
+  {
+    "asset_id": "SRV-026",
+    "hostname": "asset-26",
+    "ip": "192.168.1.35",
+    "os": "ubuntu 22.04",
+    "software": [
+      {
+        "name": "ubuntu",
+        "version": "22.04"
+      },
+      {
+        "name": "mysql",
+        "version": "8.0"
+      },
+      {
+        "name": "wireshark",
+        "version": "4.0"
+      }
+    ],
+    "department": "IT",
+    "criticality": "HIGH"
+  },
+  {
+    "asset_id": "SRV-027",
+    "hostname": "asset-27",
+    "ip": "192.168.1.36",
+    "os": "windows server 2016",
+    "software": [
+      {
+        "name": "windows server",
+        "version": "2016"
+      },
+      {
+        "name": "nodejs",
+        "version": "14.0"
+      },
+      {
+        "name": "python",
+        "version": "3.10"
+      }
+    ],
+    "department": "DevOps",
+    "criticality": "HIGH"
+  },
+  {
+    "asset_id": "SRV-028",
+    "hostname": "asset-28",
+    "ip": "192.168.1.37",
+    "os": "windows server 2016",
+    "software": [
+      {
+        "name": "windows server",
+        "version": "2016"
+      },
+      {
+        "name": "apache",
+        "version": "2.4.54"
+      },
+      {
+        "name": "php",
+        "version": "8.1"
+      }
+    ],
+    "department": "Engineering",
+    "criticality": "MEDIUM"
+  },
+  {
+    "asset_id": "SRV-029",
+    "hostname": "asset-29",
+    "ip": "192.168.1.38",
+    "os": "ubuntu 20.04",
+    "software": [
+      {
+        "name": "ubuntu",
+        "version": "20.04"
+      },
+      {
+        "name": "python",
+        "version": "3.10"
+      },
+      {
+        "name": "microsoft sql server",
+        "version": "2016"
+      },
+      {
+        "name": "openssl",
+        "version": "3.0"
+      },
+      {
+        "name": "php",
+        "version": "7.4"
+      }
+    ],
+    "department": "Database",
+    "criticality": "CRITICAL"
+  },
+  {
+    "asset_id": "SRV-030",
+    "hostname": "asset-30",
+    "ip": "192.168.1.39",
+    "os": "windows server 2019",
+    "software": [
+      {
+        "name": "windows server",
+        "version": "2019"
+      },
+      {
+        "name": "docker",
+        "version": "20.10"
+      },
+      {
+        "name": "mongodb",
+        "version": "5.0"
+      }
+    ],
+    "department": "Security",
+    "criticality": "HIGH"
+  },
+  {
+    "asset_id": "SRV-031",
+    "hostname": "asset-31",
+    "ip": "192.168.1.40",
+    "os": "ubuntu 20.04",
+    "software": [
+      {
+        "name": "ubuntu",
+        "version": "20.04"
+      },
+      {
+        "name": "nginx",
+        "version": "1.22.0"
+      },
+      {
+        "name": "nmap",
+        "version": "7.80"
+      }
+    ],
+    "department": "Database",
+    "criticality": "LOW"
+  },
+  {
+    "asset_id": "SRV-032",
+    "hostname": "asset-32",
+    "ip": "192.168.1.41",
+    "os": "windows server 2019",
+    "software": [
+      {
+        "name": "windows server",
+        "version": "2019"
+      },
+      {
+        "name": "apache",
+        "version": "2.4.57"
+      },
+      {
+        "name": "nodejs",
+        "version": "14.0"
+      },
+      {
+        "name": "mysql",
+        "version": "5.7"
+      },
+      {
+        "name": "php",
+        "version": "7.4"
+      }
+    ],
+    "department": "Engineering",
+    "criticality": "HIGH"
+  },
+  {
+    "asset_id": "SRV-033",
+    "hostname": "asset-33",
+    "ip": "192.168.1.42",
+    "os": "windows server 2019",
+    "software": [
+      {
+        "name": "windows server",
+        "version": "2019"
+      },
+      {
+        "name": "nmap",
+        "version": "7.93"
+      },
+      {
+        "name": "mysql",
+        "version": "8.0"
+      },
+      {
+        "name": "mongodb",
+        "version": "5.0"
+      },
+      {
+        "name": "docker",
+        "version": "24.0"
+      }
+    ],
+    "department": "IT",
+    "criticality": "CRITICAL"
+  },
+  {
+    "asset_id": "SRV-034",
+    "hostname": "asset-34",
+    "ip": "192.168.1.43",
+    "os": "ubuntu 22.04",
+    "software": [
+      {
+        "name": "ubuntu",
+        "version": "22.04"
+      },
+      {
+        "name": "mysql",
+        "version": "8.0"
+      },
+      {
+        "name": "openssl",
+        "version": "3.0"
+      },
+      {
+        "name": "python",
+        "version": "3.9"
+      },
+      {
+        "name": "docker",
+        "version": "24.0"
+      }
+    ],
+    "department": "Security",
+    "criticality": "HIGH"
+  },
+  {
+    "asset_id": "SRV-035",
+    "hostname": "asset-35",
+    "ip": "192.168.1.44",
+    "os": "windows server 2016",
+    "software": [
+      {
+        "name": "windows server",
+        "version": "2016"
+      },
+      {
+        "name": "nodejs",
+        "version": "14.0"
+      },
+      {
+        "name": "apache",
+        "version": "2.4.57"
+      }
+    ],
+    "department": "IT",
+    "criticality": "LOW"
+  },
+  {
+    "asset_id": "SRV-036",
+    "hostname": "asset-36",
+    "ip": "192.168.1.45",
+    "os": "ubuntu 20.04",
+    "software": [
+      {
+        "name": "ubuntu",
+        "version": "20.04"
+      },
+      {
+        "name": "docker",
+        "version": "24.0"
+      },
+      {
+        "name": "nodejs",
+        "version": "16.0"
+      },
+      {
+        "name": "microsoft sql server",
+        "version": "2019"
+      }
+    ],
+    "department": "Database",
+    "criticality": "CRITICAL"
+  },
+  {
+    "asset_id": "SRV-037",
+    "hostname": "asset-37",
+    "ip": "192.168.1.46",
+    "os": "windows server 2019",
+    "software": [
+      {
+        "name": "windows server",
+        "version": "2019"
+      },
+      {
+        "name": "wireshark",
+        "version": "4.0"
+      },
+      {
+        "name": "php",
+        "version": "8.1"
+      },
+      {
+        "name": "mysql",
+        "version": "8.0"
+      },
+      {
+        "name": "nmap",
+        "version": "7.93"
+      }
+    ],
+    "department": "Security",
+    "criticality": "MEDIUM"
+  },
+  {
+    "asset_id": "SRV-038",
+    "hostname": "asset-38",
+    "ip": "192.168.1.47",
+    "os": "windows 10",
+    "software": [
+      {
+        "name": "windows",
+        "version": "10"
+      },
+      {
+        "name": "openssl",
+        "version": "1.1.1"
+      },
+      {
+        "name": "wireshark",
+        "version": "4.0"
+      },
+      {
+        "name": "nodejs",
+        "version": "14.0"
+      },
+      {
+        "name": "nginx",
+        "version": "1.22.0"
+      }
+    ],
+    "department": "IT",
+    "criticality": "MEDIUM"
+  },
+  {
+    "asset_id": "SRV-039",
+    "hostname": "asset-39",
+    "ip": "192.168.1.48",
+    "os": "windows 10",
+    "software": [
+      {
+        "name": "windows",
+        "version": "10"
+      },
+      {
+        "name": "nodejs",
+        "version": "14.0"
+      },
+      {
+        "name": "nginx",
+        "version": "1.18.0"
+      },
+      {
+        "name": "python",
+        "version": "3.10"
+      },
+      {
+        "name": "microsoft sql server",
+        "version": "2016"
+      }
+    ],
+    "department": "Security",
+    "criticality": "HIGH"
+  },
+  {
+    "asset_id": "SRV-040",
+    "hostname": "asset-40",
+    "ip": "192.168.1.49",
+    "os": "windows 10",
+    "software": [
+      {
+        "name": "windows",
+        "version": "10"
+      },
+      {
+        "name": "php",
+        "version": "7.4"
+      },
+      {
+        "name": "openssl",
+        "version": "3.0"
+      },
+      {
+        "name": "microsoft sql server",
+        "version": "2019"
+      },
+      {
+        "name": "mysql",
+        "version": "5.7"
+      }
+    ],
+    "department": "Database",
+    "criticality": "LOW"
+  },
+  {
+    "asset_id": "SRV-041",
+    "hostname": "asset-41",
+    "ip": "192.168.1.50",
+    "os": "ubuntu 22.04",
+    "software": [
+      {
+        "name": "ubuntu",
+        "version": "22.04"
+      },
+      {
+        "name": "apache",
+        "version": "2.4.54"
+      },
+      {
+        "name": "mysql",
+        "version": "8.0"
+      }
+    ],
+    "department": "Security",
+    "criticality": "HIGH"
+  },
+  {
+    "asset_id": "SRV-042",
+    "hostname": "asset-42",
+    "ip": "192.168.1.51",
+    "os": "windows server 2019",
+    "software": [
+      {
+        "name": "windows server",
+        "version": "2019"
+      },
+      {
+        "name": "apache",
+        "version": "2.4.54"
+      },
+      {
+        "name": "microsoft sql server",
+        "version": "2019"
+      }
+    ],
+    "department": "IT",
+    "criticality": "LOW"
+  },
+  {
+    "asset_id": "SRV-043",
+    "hostname": "asset-43",
+    "ip": "192.168.1.52",
+    "os": "ubuntu 20.04",
+    "software": [
+      {
+        "name": "ubuntu",
+        "version": "20.04"
+      },
+      {
+        "name": "php",
+        "version": "8.1"
+      },
+      {
+        "name": "microsoft sql server",
+        "version": "2019"
+      },
+      {
+        "name": "nginx",
+        "version": "1.18.0"
+      }
+    ],
+    "department": "Engineering",
+    "criticality": "LOW"
+  },
+  {
+    "asset_id": "SRV-044",
+    "hostname": "asset-44",
+    "ip": "192.168.1.53",
+    "os": "ubuntu 22.04",
+    "software": [
+      {
+        "name": "ubuntu",
+        "version": "22.04"
+      },
+      {
+        "name": "mongodb",
+        "version": "5.0"
+      },
+      {
+        "name": "openssl",
+        "version": "1.1.1"
+      },
+      {
+        "name": "php",
+        "version": "8.1"
+      },
+      {
+        "name": "nmap",
+        "version": "7.93"
+      }
+    ],
+    "department": "IT",
+    "criticality": "LOW"
+  },
+  {
+    "asset_id": "SRV-045",
+    "hostname": "asset-45",
+    "ip": "192.168.1.54",
+    "os": "windows 10",
+    "software": [
+      {
+        "name": "windows",
+        "version": "10"
+      },
+      {
+        "name": "php",
+        "version": "7.4"
+      },
+      {
+        "name": "nmap",
+        "version": "7.80"
+      },
+      {
+        "name": "openssl",
+        "version": "3.0"
+      },
+      {
+        "name": "apache",
+        "version": "2.4.54"
+      }
+    ],
+    "department": "Security",
+    "criticality": "CRITICAL"
+  },
+  {
+    "asset_id": "SRV-046",
+    "hostname": "asset-46",
+    "ip": "192.168.1.55",
+    "os": "ubuntu 20.04",
+    "software": [
+      {
+        "name": "ubuntu",
+        "version": "20.04"
+      },
+      {
+        "name": "microsoft sql server",
+        "version": "2019"
+      },
+      {
+        "name": "openssl",
+        "version": "3.0"
+      }
+    ],
+    "department": "Database",
+    "criticality": "LOW"
+  },
+  {
+    "asset_id": "SRV-047",
+    "hostname": "asset-47",
+    "ip": "192.168.1.56",
+    "os": "ubuntu 22.04",
+    "software": [
+      {
+        "name": "ubuntu",
+        "version": "22.04"
+      },
+      {
+        "name": "nodejs",
+        "version": "14.0"
+      },
+      {
+        "name": "mongodb",
+        "version": "4.4"
+      },
+      {
+        "name": "php",
+        "version": "7.4"
+      }
+    ],
+    "department": "Database",
+    "criticality": "CRITICAL"
+  },
+  {
+    "asset_id": "SRV-048",
+    "hostname": "asset-48",
+    "ip": "192.168.1.57",
+    "os": "ubuntu 20.04",
+    "software": [
+      {
+        "name": "ubuntu",
+        "version": "20.04"
+      },
+      {
+        "name": "apache",
+        "version": "2.4.57"
+      },
+      {
+        "name": "wireshark",
+        "version": "3.6"
+      },
+      {
+        "name": "php",
+        "version": "8.1"
+      },
+      {
+        "name": "nginx",
+        "version": "1.22.0"
+      }
+    ],
+    "department": "DevOps",
+    "criticality": "MEDIUM"
+  },
+  {
+    "asset_id": "SRV-049",
+    "hostname": "asset-49",
+    "ip": "192.168.1.58",
+    "os": "ubuntu 22.04",
+    "software": [
+      {
+        "name": "ubuntu",
+        "version": "22.04"
+      },
+      {
+        "name": "mysql",
+        "version": "5.7"
+      },
+      {
+        "name": "nodejs",
+        "version": "16.0"
+      },
+      {
+        "name": "wireshark",
+        "version": "4.0"
+      },
+      {
+        "name": "nginx",
+        "version": "1.22.0"
+      }
+    ],
+    "department": "Security",
+    "criticality": "HIGH"
+  },
+  {
+    "asset_id": "SRV-050",
+    "hostname": "asset-50",
+    "ip": "192.168.1.59",
+    "os": "windows server 2016",
+    "software": [
+      {
+        "name": "windows server",
+        "version": "2016"
+      },
+      {
+        "name": "wireshark",
+        "version": "3.6"
+      },
+      {
+        "name": "mongodb",
+        "version": "5.0"
+      }
+    ],
+    "department": "IT",
+    "criticality": "CRITICAL"
+  }
+]
